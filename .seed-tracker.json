@@ -38,7 +38,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
-      "lastSolvedAt": "2026-12-25T15:07:01.713Z"
+      "lastSolvedAt": "2026-12-25T15:09:46.492Z"
     },
     "Q0.183": {
       "questionId": "Q0.183",
@@ -51,7 +51,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.183-swap-halves-of-phone-number",
-      "lastSolvedAt": "2026-12-25T15:07:08.694Z"
+      "lastSolvedAt": "2026-12-25T15:09:49.590Z"
     },
     "Q0.177": {
       "questionId": "Q0.177",
@@ -64,9 +64,9 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
-      "lastSolvedAt": "2026-12-25T15:09:48.023Z"
+      "lastSolvedAt": "2026-12-25T15:07:12.881Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T15:09:48.023Z"
+  "lastSynced": "2026-12-25T15:09:49.590Z"
 }
